@@ -2,6 +2,10 @@
 
 # arithmentique
 
+<img width="1919" height="1006" alt="Capture d’écran 2026-12-05 033503" src="https://github.com/user-attachments/assets/91e3d733-a79a-4e97-8833-eb50575c3a94" />
+
+
+
 ### Guide complet de l’arithmétique — de A à Z
 
 **Auteur :** [hackerstchad](https://github.com/hackerstchad)  
